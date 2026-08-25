@@ -1,0 +1,53 @@
+RequestID,Title,BusinessUnit,SubmittedBy,DateSubmitted,RequestType,Priority,Status,AICategory,EstimatedEffort,LinkedInitiativeID
+REQ-1023,Predict equipment failure from sensor data,Property Operations,Isabelle Roy,2025-01-11,Forecasting,Low,Converted,Operational efficiency,M,INIT-004
+REQ-1031,Flag ESG reporting data gaps,Sustainability & ESG,Grace Adeyemi,2025-01-17,Analytics,Medium,Approved,Compliance & risk,S,
+REQ-1026,Draft first-pass investment memos,Investments & Development,Olivia Stewart,2025-01-25,GenAI / Copilot,Medium,Triaged,Operational efficiency,L,
+REQ-1033,Predict lease renewal likelihood by tenant,Leasing,Tomas Novak,2025-02-10,Forecasting,Low,New,,M,
+REQ-1003,Automate certificate of insurance tracking,Leasing,Grace Adeyemi,2025-02-16,Automation,Medium,Approved,Compliance & risk,M,
+REQ-1018,Detect anomalies in utility billing,Sustainability & ESG,Chloe Dubois,2025-02-28,Analytics,Low,Approved,Cost reduction,XL,
+REQ-1048,Summarize new lease documents,Asset Management,Lucas Moreau,2025-03-01,Document Processing,Medium,New,,S,
+REQ-1024,Flag ESG reporting data gaps,Sustainability & ESG,Liam Gallagher,2025-03-03,Analytics,Medium,Approved,Compliance & risk,M,
+REQ-1036,Flag ESG reporting data gaps,Sustainability & ESG,Arjun Mehta,2025-03-15,Analytics,Low,Approved,Compliance & risk,M,
+REQ-1002,Automate monthly rent roll reconciliation,Finance,Isabelle Roy,2025-03-19,Automation,Medium,New,,M,
+REQ-1050,Automate certificate of insurance tracking,Leasing,Rafael Costa,2025-04-01,Automation,Low,Triaged,Compliance & risk,S,
+REQ-1008,Flag ESG reporting data gaps,Sustainability & ESG,Fatima Saleh,2025-04-02,Analytics,Low,New,,L,
+REQ-1000,Predict equipment failure from sensor data,Property Operations,Grace Adeyemi,2025-04-19,Forecasting,Low,Converted,Operational efficiency,L,INIT-004
+REQ-1005,Auto-classify maintenance tickets by trade,Property Operations,Yuki Tanaka,2025-05-29,Automation,Low,Rejected,Operational efficiency,S,
+REQ-1006,Auto-route vendor invoices for approval,Finance,Priya Nair,2025-05-31,Automation,Medium,Converted,Operational efficiency,M,INIT-006
+REQ-1040,Benchmark portfolio rents against market,Investor Relations,Priya Nair,2025-06-03,Analytics,Low,On Hold,Revenue growth,M,
+REQ-1029,Automate monthly rent roll reconciliation,Finance,Yuki Tanaka,2025-06-09,Automation,High,On Hold,Operational efficiency,L,
+REQ-1004,Predict equipment failure from sensor data,Property Operations,Chloe Dubois,2025-06-12,Forecasting,Low,Converted,Operational efficiency,M,INIT-004
+REQ-1049,Predict equipment failure from sensor data,Property Operations,Nadia Haddad,2025-06-20,Forecasting,Low,Converted,Operational efficiency,XL,INIT-004
+REQ-1022,Summarize new lease documents,Asset Management,Marcus Bennett,2025-06-26,Document Processing,Medium,Triaged,Operational efficiency,S,
+REQ-1046,Score acquisition opportunities,Investments & Development,Ethan Brooks,2025-08-14,Analytics,Medium,Converted,Revenue growth,L,INIT-005
+REQ-1021,Forecast common area maintenance costs,Asset Management,Arjun Mehta,2025-08-22,Forecasting,Medium,Approved,Cost reduction,S,
+REQ-1019,Automate certificate of insurance tracking,Leasing,Nadia Haddad,2025-08-25,Automation,Low,Approved,Compliance & risk,XL,
+REQ-1010,Forecast common area maintenance costs,Asset Management,Devon Wallace,2025-08-25,Forecasting,Medium,Triaged,Cost reduction,M,
+REQ-1014,Predict lease renewal likelihood by tenant,Leasing,Rafael Costa,2025-08-30,Forecasting,Medium,New,,M,
+REQ-1015,Auto-classify maintenance tickets by trade,Property Operations,Isabelle Roy,2025-09-02,Automation,High,Approved,Operational efficiency,M,
+REQ-1001,Sentiment analysis on tenant emails,Tenant Experience,Liam Gallagher,2025-09-07,GenAI / Copilot,Medium,Rejected,Customer experience,M,
+REQ-1020,Extract clauses from vendor contracts,Finance,Fatima Saleh,2025-09-12,Document Processing,Low,Rejected,Compliance & risk,M,
+REQ-1035,Summarize new lease documents,Asset Management,Rafael Costa,2025-09-21,Document Processing,Low,New,,S,
+REQ-1007,Automate certificate of insurance tracking,Leasing,Grace Adeyemi,2025-09-24,Automation,Medium,Approved,Compliance & risk,L,
+REQ-1028,Sentiment analysis on tenant emails,Tenant Experience,Rafael Costa,2025-09-29,GenAI / Copilot,High,Triaged,Customer experience,S,
+REQ-1047,Forecast common area maintenance costs,Asset Management,Sofia Ramos,2025-10-08,Forecasting,High,Triaged,Cost reduction,L,
+REQ-1042,Predict lease renewal likelihood by tenant,Leasing,Devon Wallace,2025-11-10,Forecasting,High,On Hold,Revenue growth,M,
+REQ-1016,Flag ESG reporting data gaps,Sustainability & ESG,Grace Adeyemi,2025-11-26,Analytics,Medium,Approved,Compliance & risk,S,
+REQ-1012,Forecast common area maintenance costs,Asset Management,Ethan Brooks,2026-01-03,Forecasting,Critical,Triaged,Cost reduction,L,
+REQ-1051,Automate monthly rent roll reconciliation,Finance,Daniel Cheng,2026-01-08,Automation,Low,New,,M,
+REQ-1009,Forecast common area maintenance costs,Asset Management,Lucas Moreau,2026-01-12,Forecasting,Low,Triaged,Cost reduction,M,
+REQ-1038,Summarize tenant satisfaction survey comments,Tenant Experience,Daniel Cheng,2026-01-23,GenAI / Copilot,Low,New,,XL,
+REQ-1032,Generate board meeting summaries,Investor Relations,Amara Okafor,2026-01-27,GenAI / Copilot,High,Triaged,Operational efficiency,S,
+REQ-1045,Auto-route vendor invoices for approval,Finance,Devon Wallace,2026-01-31,Automation,Medium,Converted,Operational efficiency,M,INIT-006
+REQ-1037,Detect anomalies in utility billing,Sustainability & ESG,Hannah Klein,2026-02-06,Analytics,High,New,,L,
+REQ-1017,Extract clauses from vendor contracts,Finance,Amara Okafor,2026-02-17,Document Processing,Medium,Triaged,Compliance & risk,S,
+REQ-1013,Detect anomalies in utility billing,Sustainability & ESG,Yuki Tanaka,2026-02-18,Analytics,Low,Triaged,Cost reduction,XL,
+REQ-1044,Draft first-pass investment memos,Investments & Development,Arjun Mehta,2026-02-22,GenAI / Copilot,Medium,Triaged,Operational efficiency,M,
+REQ-1041,Sentiment analysis on tenant emails,Tenant Experience,Priya Nair,2026-03-17,GenAI / Copilot,Medium,New,,XL,
+REQ-1043,Predict equipment failure from sensor data,Property Operations,Amara Okafor,2026-03-20,Forecasting,Low,Converted,Operational efficiency,L,INIT-004
+REQ-1034,Detect anomalies in utility billing,Sustainability & ESG,Nadia Haddad,2026-04-04,Analytics,Medium,New,,L,
+REQ-1030,Auto-route vendor invoices for approval,Finance,Olivia Stewart,2026-04-12,Automation,High,Converted,Operational efficiency,M,INIT-006
+REQ-1025,Generate board meeting summaries,Investor Relations,Grace Adeyemi,2026-05-07,GenAI / Copilot,High,New,,S,
+REQ-1011,Chatbot for internal IT support,IT & Digital,Daniel Cheng,2026-05-18,Chatbot,Critical,New,,XL,
+REQ-1027,Predict equipment failure from sensor data,Property Operations,Nadia Haddad,2026-05-19,Forecasting,Critical,Converted,Operational efficiency,S,INIT-004
+REQ-1039,Extract clauses from vendor contracts,Finance,Nadia Haddad,2026-05-25,Document Processing,Medium,Triaged,Compliance & risk,XL,

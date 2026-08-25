@@ -1,0 +1,19 @@
+ChampionID,Name,BusinessUnit,Role,DateOnboarded,SessionsAttended,EngagementScore,Active
+CHM-100,Rafael Costa,Tenant Experience,Manager,2026-01-02,4,66,Yes
+CHM-101,Liam Gallagher,Leasing,Analyst,2025-12-28,10,90,Yes
+CHM-102,Isabelle Roy,Sustainability & ESG,Director,2025-04-18,2,52,Yes
+CHM-103,Ethan Brooks,Asset Management,Director,2025-01-09,4,68,No
+CHM-104,Daniel Cheng,Leasing,Specialist,2025-02-23,0,38,No
+CHM-105,Tomas Novak,Leasing,Specialist,2026-01-01,10,84,Yes
+CHM-106,Hannah Klein,Leasing,Coordinator,2025-10-15,7,77,Yes
+CHM-107,Nadia Haddad,Finance,Director,2026-03-17,10,96,Yes
+CHM-108,Fatima Saleh,Investor Relations,Analyst,2025-04-28,3,46,Yes
+CHM-109,Lucas Moreau,Investments & Development,Manager,2025-10-04,2,46,Yes
+CHM-110,Yuki Tanaka,Investments & Development,Manager,2025-03-29,8,74,Yes
+CHM-111,Arjun Mehta,Leasing,Director,2025-08-10,9,81,Yes
+CHM-112,Olivia Stewart,Investor Relations,Director,2025-04-07,9,86,Yes
+CHM-113,Amara Okafor,Property Operations,Specialist,2025-10-01,8,80,Yes
+CHM-114,Chloe Dubois,Investor Relations,Coordinator,2025-10-19,1,47,No
+CHM-115,Priya Nair,IT & Digital,Director,2026-03-13,2,56,Yes
+CHM-116,Grace Adeyemi,IT & Digital,Coordinator,2026-03-07,1,40,No
+CHM-117,Devon Wallace,Property Operations,Analyst,2025-03-24,1,46,Yes
